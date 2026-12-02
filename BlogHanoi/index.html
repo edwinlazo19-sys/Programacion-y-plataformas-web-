@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Descubre la historia, cultura y datos de Hanói, capital de Vietnam.">
+  <title>Inicio | Hanói Explorer</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido principal</a>
+  <header class="encabezado">
+    <a class="marca" href="index.html">Hanói Explorer 🇻🇳</a>
+    <nav aria-label="Navegación principal">
+      <a href="index.html" aria-current="page">Inicio</a>
+      <a href="galeria.html">Galería</a>
+      <a href="evaluacion.html">Evaluación</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="portada" aria-labelledby="titulo-portada">
+      <div class="portada-texto">
+        <p class="etiqueta">Un viaje por el sudeste asiático</p>
+        <h1 id="titulo-portada">Hanói, capital de Vietnam</h1>
+        <p>Historia milenaria, lagos, templos y calles llenas de vida. Conoce esta ciudad a través de nuestro blog interactivo.</p>
+        <a class="boton" href="galeria.html">Descubrir los lugares de Hanói</a>
+      </div>
+      <figure class="portada-imagen">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Hoan_Kiem_Lake_photo.jpg/960px-Hoan_Kiem_Lake_photo.jpg"
+             alt="Lago Hoàn Kiếm, con la Torre de la Tortuga en una pequeña isla, en Hanói"
+             width="960" height="540" fetchpriority="high">
+        <figcaption>El lago Hoàn Kiếm, en el centro histórico de Hanói.</figcaption>
+      </figure>
+    </section>
+
+    <section class="seccion" aria-labelledby="historia">
+      <h2 id="historia">Historia y lugares destacados</h2>
+      <p>Hanói es la capital de Vietnam y se encuentra en el norte del país, junto al delta del río Rojo. Su antiguo nombre, Thăng Long, recuerda su extensa historia. Hoy reúne monumentos, mercados y barrios tradicionales.</p>
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <h3>El lago Hoàn Kiếm</h3>
+          <p>Es un punto de encuentro para pasear y observar la vida diaria de la ciudad.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Templo de la Literatura</h3>
+          <p>Fundado en 1070, es uno de los lugares históricos más asociados con el estudio y la educación.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>El Barrio Antiguo</h3>
+          <p>Sus calles combinan negocios tradicionales, arquitectura y gastronomía local.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="datos">
+      <h2 id="datos">Ficha informativa de Hanói</h2>
+      <p>La tabla reúne información de la ciudad y del país al que pertenece.</p>
+      <div class="tabla-contenedor" role="region" aria-label="Tabla informativa de Hanói, desplazable horizontalmente" tabindex="0">
+        <table>
+          <caption>Datos geográficos y culturales de Hanói y Vietnam</caption>
+          <thead>
+            <tr><th scope="col">Característica</th><th scope="col">Información</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Capital</th><td>Hanói (Hà Nội)</td></tr>
+            <tr><th scope="row">País</th><td>Vietnam</td></tr>
+            <tr><th scope="row">Continente</th><td>Asia</td></tr>
+            <tr><th scope="row">Ubicación</th><td>Norte de Vietnam, región del delta del río Rojo</td></tr>
+            <tr><th scope="row">Habitantes de Hanói</th><td>Aproximadamente 8,86 millones (estimación de 2025)</td></tr>
+            <tr><th scope="row">Superficie de Hanói</th><td>Aproximadamente 3.360 km²</td></tr>
+            <tr><th scope="row">Moneda</th><td>Dong vietnamita (VND)</td></tr>
+            <tr><th scope="row">Huso horario</th><td>UTC+7</td></tr>
+            <tr><th scope="row">Idioma oficial</th><td>Vietnamita</td></tr>
+            <tr><th scope="row">Dominio del país</th><td>.vn</td></tr>
+          </tbody>
+          <tfoot>
+            <tr><td colspan="2">Nota: la cifra de habitantes es una estimación de 2025.</td></tr>
+          </tfoot>
+        </table>
+      </div>
+      <p class="fuentes">Fuentes: <a href="https://vietnam.travel/things-to-do/11-must-see-attractions-ha-noi/" target="_blank" rel="noopener noreferrer">sitio oficial de turismo de Vietnam</a> y <a href="https://thongkehanoi.nso.gov.vn/" target="_blank" rel="noopener noreferrer">Oficina de Estadísticas de Hanói</a>.</p>
+    </section>
+  </main>
+  <footer class="pie">Hanói Explorer | Proyecto educativo de HTML5, CSS3 y JavaScript | 2026</footer>
+</body>
+</html>

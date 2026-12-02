@@ -1,0 +1,164 @@
+/* 1. Estilos globales y colores accesibles */
+:root {
+  --verde: #123b38;
+  --rojo: #8a2424;
+  --fondo: #f7f5ee;
+  --texto: #202b31;
+  --borde: #bdc9c4;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--texto);
+  background-color: var(--fondo);
+}
+main { flex: 1; }
+a { color: #802020; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid #00594e; outline-offset: 3px; }
+.encabezado :focus-visible { outline-color: #ffdf81; }
+.saltar {
+  position: absolute;
+  left: 12px;
+  top: -100px;
+  z-index: 10;
+  padding: 10px 14px;
+  color: #fff;
+  background: #123b38;
+  border-radius: 6px;
+}
+.saltar:focus { top: 12px; }
+
+/* 2. Encabezado y barra nav compartida */
+.encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 15px 5%;
+  background: var(--verde);
+}
+.marca { color: #fff; font-size: 1.35rem; font-weight: 700; text-decoration: none; }
+.encabezado nav { display: flex; flex-wrap: wrap; gap: 8px; }
+.encabezado nav a {
+  display: inline-block;
+  color: #fff;
+  padding: 9px 14px;
+  border-radius: 7px;
+  text-decoration: none;
+}
+.encabezado nav a:hover,
+.encabezado nav a[aria-current="page"] { background: var(--rojo); }
+
+/* 3. Portada y tarjetas con Flexbox */
+.portada {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 28px;
+  padding: 48px 5%;
+  background: linear-gradient(135deg, #e6efea, #fff5e8);
+}
+.portada-texto, .portada-imagen { flex: 1 1 300px; min-width: 0; }
+.portada h1 { font-size: clamp(2rem, 4.6vw, 3.2rem); line-height: 1.18; }
+.etiqueta { color: var(--rojo); font-weight: bold; text-transform: uppercase; letter-spacing: .08em; }
+.portada-imagen { margin: 0; }
+.portada-imagen img { display: block; width: 100%; height: auto; max-height: 350px; object-fit: cover; border-radius: 12px; }
+figcaption { padding: 10px 4px; font-size: .95rem; }
+.seccion { width: 100%; max-width: 1100px; margin: 0 auto; padding: 34px 5%; }
+.seccion h1, .seccion h2, .tarjeta h3 { color: var(--verde); }
+.tarjetas, .galeria { display: flex; flex-wrap: wrap; gap: 18px; }
+.tarjeta, .foto {
+  flex: 1 1 250px;
+  min-width: 0;
+  background: #fff;
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.tarjeta { padding: 18px; }
+.tarjeta h3 { margin-top: 0; }
+.foto { margin: 0; }
+.foto img { display: block; width: 100%; height: 230px; object-fit: cover; }
+.foto figcaption { padding: 13px; }
+
+/* 4. Tabla semántica */
+.tabla-contenedor { max-width: 100%; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+caption { padding: 12px; font-weight: bold; text-align: left; }
+th, td { padding: 10px 13px; border: 1px solid var(--borde); text-align: left; }
+thead { background: var(--verde); color: #fff; }
+tbody tr:nth-child(even) { background: #edf3ef; }
+tfoot { background: #e5eee9; }
+.fuentes { font-size: .95rem; }
+
+/* 5. Video adaptable */
+.seccion-video { margin-top: 34px; }
+.video-responsive { width: 100%; aspect-ratio: 16 / 9; }
+.video-responsive iframe { width: 100%; height: 100%; border: 0; border-radius: 12px; }
+
+/* 6. Formulario y resultados accesibles */
+.evaluacion { max-width: 850px; }
+fieldset {
+  margin: 0 0 18px;
+  padding: 18px;
+  background: #fff;
+  border: 2px solid var(--borde);
+  border-radius: 10px;
+}
+legend { padding: 0 6px; color: var(--verde); font-weight: bold; }
+.opcion { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+.opcion input { width: 19px; height: 19px; margin: 0; accent-color: var(--verde); }
+.opcion label { padding: 5px 0; cursor: pointer; }
+fieldset.acierto { border-color: #236f4b; }
+fieldset.fallo { border-color: #a33b24; }
+.acciones { display: flex; flex-wrap: wrap; gap: 12px; }
+.boton {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--rojo);
+  color: #fff;
+  font: inherit;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+.boton:hover { background: #631919; color: #fff; }
+.boton.secundario { background: #e3ebe5; color: var(--verde); border: 2px solid var(--verde); }
+.boton.secundario:hover { background: #d3e3d7; color: var(--verde); }
+.resultado { margin-top: 22px; padding: 18px; border-left: 5px solid var(--verde); background: #fff; border-radius: 8px; }
+.resultado[hidden] { display: none; }
+.resultado h2 { margin-top: 0; }
+.resultado li { margin: 5px 0; }
+.aviso { padding: 12px; border: 2px solid var(--rojo); background: #fff; }
+.pie { padding: 22px 5%; background: var(--verde); color: #fff; text-align: center; }
+
+/* 7. Media Queries: teléfonos y pantallas pequeñas */
+@media (max-width: 700px) {
+  .encabezado { justify-content: center; text-align: center; }
+  .encabezado nav { justify-content: center; }
+  .portada { padding-top: 28px; padding-bottom: 28px; }
+  .seccion { padding-top: 25px; padding-bottom: 25px; }
+}
+@media (max-width: 420px) {
+  .marca { font-size: 1.15rem; }
+  .encabezado nav a { padding: 8px 10px; }
+  th, td { padding: 8px; font-size: .9rem; }
+  fieldset { padding: 13px; }
+  .boton { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

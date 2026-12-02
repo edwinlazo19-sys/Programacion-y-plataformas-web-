@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Autoevaluación interactiva de cinco preguntas sobre Hanói.">
+  <title>Evaluación | Hanói Explorer</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido principal</a>
+  <header class="encabezado">
+    <a class="marca" href="index.html">Hanói Explorer 🇻🇳</a>
+    <nav aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="galeria.html">Galería</a>
+      <a href="evaluacion.html" aria-current="page">Evaluación</a>
+    </nav>
+  </header>
+
+  <main id="contenido" class="seccion evaluacion">
+    <h1>Autoevaluación sobre Hanói</h1>
+    <p id="instrucciones">Selecciona una respuesta por pregunta. Todas son obligatorias. Al enviar, recibirás tu puntaje y las correcciones.</p>
+    <noscript><p class="aviso">Activa JavaScript en tu navegador para poder calificar la evaluación.</p></noscript>
+
+    <form id="formularioQuiz" aria-describedby="instrucciones">
+      <fieldset>
+        <legend>1. ¿De qué país es capital Hanói?</legend>
+        <div class="opcion"><input id="q1a" type="radio" name="q1" value="china" required><label for="q1a">China</label></div>
+        <div class="opcion"><input id="q1b" type="radio" name="q1" value="vietnam"><label for="q1b">Vietnam</label></div>
+        <div class="opcion"><input id="q1c" type="radio" name="q1" value="tailandia"><label for="q1c">Tailandia</label></div>
+      </fieldset>
+      <fieldset>
+        <legend>2. ¿En qué continente está Hanói?</legend>
+        <div class="opcion"><input id="q2a" type="radio" name="q2" value="europa" required><label for="q2a">Europa</label></div>
+        <div class="opcion"><input id="q2b" type="radio" name="q2" value="asia"><label for="q2b">Asia</label></div>
+        <div class="opcion"><input id="q2c" type="radio" name="q2" value="africa"><label for="q2c">África</label></div>
+      </fieldset>
+      <fieldset>
+        <legend>3. ¿Qué lago es un símbolo de Hanói?</legend>
+        <div class="opcion"><input id="q3a" type="radio" name="q3" value="titicaca" required><label for="q3a">Lago Titicaca</label></div>
+        <div class="opcion"><input id="q3b" type="radio" name="q3" value="hoan-kiem"><label for="q3b">Lago Hoàn Kiếm</label></div>
+        <div class="opcion"><input id="q3c" type="radio" name="q3" value="baikal"><label for="q3c">Lago Baikal</label></div>
+      </fieldset>
+      <fieldset>
+        <legend>4. ¿Cuál es la moneda de Vietnam?</legend>
+        <div class="opcion"><input id="q4a" type="radio" name="q4" value="yen" required><label for="q4a">Yen</label></div>
+        <div class="opcion"><input id="q4b" type="radio" name="q4" value="dong"><label for="q4b">Dong vietnamita</label></div>
+        <div class="opcion"><input id="q4c" type="radio" name="q4" value="peso"><label for="q4c">Peso</label></div>
+      </fieldset>
+      <fieldset>
+        <legend>5. ¿Qué lugar de Hanói se relaciona con la educación?</legend>
+        <div class="opcion"><input id="q5a" type="radio" name="q5" value="coliseo" required><label for="q5a">Coliseo romano</label></div>
+        <div class="opcion"><input id="q5b" type="radio" name="q5" value="literatura"><label for="q5b">Templo de la Literatura</label></div>
+        <div class="opcion"><input id="q5c" type="radio" name="q5" value="eiffel"><label for="q5c">Torre Eiffel</label></div>
+      </fieldset>
+      <div class="acciones">
+        <button class="boton" type="submit">Calificar respuestas</button>
+        <button class="boton secundario" type="reset">Volver a intentar</button>
+      </div>
+    </form>
+    <section id="resultado" class="resultado" role="status" aria-live="polite" aria-atomic="true" tabindex="-1" hidden></section>
+  </main>
+  <footer class="pie">Hanói Explorer | Proyecto educativo de HTML5, CSS3 y JavaScript | 2026</footer>
+</body>
+</html>

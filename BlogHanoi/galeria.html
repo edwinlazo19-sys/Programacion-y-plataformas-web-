@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Galería accesible con fotografías y video de Hanói, Vietnam.">
+  <title>Galería | Hanói Explorer</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido principal</a>
+  <header class="encabezado">
+    <a class="marca" href="index.html">Hanói Explorer 🇻🇳</a>
+    <nav aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="galeria.html" aria-current="page">Galería</a>
+      <a href="evaluacion.html">Evaluación</a>
+    </nav>
+  </header>
+
+  <main id="contenido" class="seccion">
+    <h1>Galería de Hanói</h1>
+    <p>Explora tres espacios representativos de la capital vietnamita. Todas las imágenes incluyen descripciones accesibles y créditos.</p>
+
+    <section class="galeria" aria-label="Fotografías de lugares de Hanói">
+      <figure class="foto">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Hoan_Kiem_Lake_photo.jpg/960px-Hoan_Kiem_Lake_photo.jpg"
+             alt="Torre de la Tortuga en una isla del lago Hoàn Kiếm, rodeada de árboles y edificios" width="960" height="540" loading="lazy">
+        <figcaption><strong>Lago Hoàn Kiếm.</strong> Autor: <a href="https://commons.wikimedia.org/wiki/File:Hoan_Kiem_Lake_photo.jpg" target="_blank" rel="noopener noreferrer">Tranhuutukkt (CC BY-SA 4.0)</a>.</figcaption>
+      </figure>
+      <figure class="foto">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Hanoi_-_Temple_of_Literature.jpg/500px-Hanoi_-_Temple_of_Literature.jpg"
+             alt="Pabellón tradicional de piedra y madera roja del Templo de la Literatura, rodeado de árboles" width="500" height="680" loading="lazy">
+        <figcaption><strong>Templo de la Literatura.</strong> Autor: <a href="https://commons.wikimedia.org/wiki/File:Hanoi_-_Temple_of_Literature.jpg" target="_blank" rel="noopener noreferrer">P. Hughes (CC BY 4.0)</a>.</figcaption>
+      </figure>
+      <figure class="foto">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Street_Scene_at_Night_-_Old_Quarter_-_Hanoi_-_Vietnam_%2848071309178%29.jpg/960px-Street_Scene_at_Night_-_Old_Quarter_-_Hanoi_-_Vietnam_%2848071309178%29.jpg"
+             alt="Calle nocturna del Barrio Antiguo de Hanói con farolas y edificios históricos iluminados" width="960" height="720" loading="lazy">
+        <figcaption><strong>Barrio Antiguo.</strong> Autor: <a href="https://commons.wikimedia.org/wiki/File:Street_Scene_at_Night_-_Old_Quarter_-_Hanoi_-_Vietnam_(48071309178).jpg" target="_blank" rel="noopener noreferrer">Adam Jones (CC BY-SA 2.0)</a>.</figcaption>
+      </figure>
+    </section>
+
+    <section class="seccion-video" aria-labelledby="titulo-video">
+      <h2 id="titulo-video">Video: un paseo por Hanói</h2>
+      <p>Recorrido urbano en 4K con subtítulos disponibles en YouTube. El reproductor puede requerir conexión a Internet.</p>
+      <div class="video-responsive">
+        <iframe src="https://www.youtube-nocookie.com/embed/QleC79ws_X8"
+                title="Recorrido en 4K por Hanói, Vietnam, con subtítulos"
+                loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <p>Si el video no se reproduce, visita <a href="https://www.youtube.com/watch?v=QleC79ws_X8" target="_blank" rel="noopener noreferrer">el recorrido de Hanói con subtítulos en YouTube</a>.</p>
+    </section>
+    <p><a class="boton" href="evaluacion.html">Responder las cinco preguntas</a></p>
+  </main>
+  <footer class="pie">Hanói Explorer | Proyecto educativo de HTML5, CSS3 y JavaScript | 2026</footer>
+</body>
+</html>
